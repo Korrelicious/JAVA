@@ -106,16 +106,16 @@ Du ska se tre olika värden som växlar.
 
 ## Testa att en instans stoppas
 
-1. Lista containers och välj en api-container:
+1. Lista containers och notera namnet på en api-container (t.ex. `<mappnamn>-api-1`):
 
 ```
 docker compose ps
 ```
 
-2. Stoppa den:
+2. Stoppa den med namnet du hittade:
 
 ```
-docker stop bokningssystem-api-1
+docker stop <namnet-på-api-containern>
 ```
 
 3. Skicka `GET http://localhost/instance` flera gånger. Du ska nu se två olika hostnames.
@@ -123,7 +123,7 @@ docker stop bokningssystem-api-1
 5. Starta instansen igen:
 
 ```
-docker start bokningssystem-api-1
+docker start <namnet-på-api-containern>
 ```
 
 ## Stoppa systemet
